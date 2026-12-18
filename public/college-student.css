@@ -1,0 +1,152 @@
+/* College introduction */
+.about-college-section .container-site > .order-1 {
+  background: #104b43;
+  color: #fff;
+  padding: clamp(20px, 3vw, 46px);
+  border-radius: 22px;
+}
+.about-college-section .container-site > .order-1 h2,
+.about-college-section .container-site > .order-1 strong {
+  color: #fff;
+}
+.about-college-section .container-site > .order-1 .text-muted {
+  color: #e0eee8;
+}
+.about-college-section .container-site > .order-1 > p:first-child {
+  background: #28665b;
+  color: #fff;
+}
+.about-college-section .container-site > .order-1 li {
+  background: #205b50;
+  color: #fff;
+}
+.about-college-section .container-site > .order-1 li .text-teal {
+  color: #d5f1e2;
+}
+.about-college-section .container-site > .order-1 li .bg-mint {
+  background: #347567;
+}
+.about-college-section .container-site > .order-1 a {
+  color: #fff;
+  border-color: #79a99a;
+}
+.about-college-section .container-site {
+  gap: clamp(24px, 5vw, 76px);
+}
+.about-college-section img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 56% center;
+  border-radius: 22px;
+  box-shadow: 0 18px 42px rgba(20, 59, 52, .16);
+}
+.about-college-section ul {
+  border-radius: 16px;
+}
+
+/* Student experience */
+.student-experience-section app-testimonials-carousel {
+  display: block;
+}
+.student-experience-section app-testimonials-carousel figure {
+  display: grid;
+  grid-template-columns: minmax(170px, 240px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(22px, 4vw, 60px);
+  padding: clamp(20px, 3vw, 44px);
+  border: 1px solid #d8e8e1;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgba(20, 59, 52, .08);
+}
+.student-experience-section figcaption {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 0 16px;
+  border: 0;
+  border-radius: 16px;
+  background: #edf6f1;
+  overflow: hidden;
+}
+.student-experience-section figcaption img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 0;
+  box-shadow: none;
+}
+.student-experience-section figcaption > span {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+.student-experience-section figure > div > div:first-child {
+  padding: clamp(18px, 3vw, 36px);
+  border: 1px solid #d8e8e1;
+  border-radius: 18px;
+  background: #f3f8f5;
+}
+.student-experience-section blockquote {
+  font-size: clamp(18px, 1.7vw, 25px);
+  line-height: 1.5;
+  font-style: normal;
+  text-align: left;
+}
+.student-experience-section figure > div {
+  min-width: 0;
+}
+@media (max-width: 767px) {
+  .about-college-section img {
+    border-radius: 16px;
+  }
+  .student-experience-section app-testimonials-carousel figure {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px;
+    border-radius: 20px;
+  }
+  .student-experience-section figcaption {
+    display: grid;
+    grid-template-columns: 86px minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    align-items: center;
+    justify-items: start;
+    text-align: left;
+    padding: 0 10px 0 0;
+    column-gap: 12px;
+  }
+  .student-experience-section figcaption img {
+    grid-row: 1 / 4;
+    width: 86px;
+    height: 108px;
+    aspect-ratio: auto;
+    object-fit: cover;
+  }
+  .student-experience-section figcaption > span {
+    margin: 0;
+  }
+  .student-experience-section figcaption > span:first-of-type {
+    align-self: end;
+  }
+  .student-experience-section figcaption > span:last-of-type {
+    align-self: start;
+    font-size: 9px;
+    padding: 4px 7px;
+  }
+  .student-experience-section figure > div > div:first-child {
+    padding: 16px;
+  }
+  .student-experience-section blockquote {
+    font-size: 16px;
+  }
+  .student-experience-section figure [role="tablist"] {
+    gap: 0;
+  }
+  .student-experience-section figure [role="tab"] {
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+}

@@ -1,0 +1,144 @@
+/* Homepage sections */
+.dims-home{
+ --ink:#15342d;--muted:#526b62;--green:#096343;--deep:#064a36;
+ --line:#dce8e0;--pale:#f2f7f2;--white:#fff;
+ color:var(--ink);font-family:"Nunito Sans",sans-serif;background:var(--white);
+}
+.dims-home *{box-sizing:border-box}
+.dims-home .home-wrap{width:min(1220px,calc(100% - 96px));margin-inline:auto}
+.dims-home .home-band{padding:clamp(64px,7.2vw,112px) 0}
+.dims-home h2,.dims-home h3,.dims-home p{margin:0}
+.dims-home h2,.dims-home h3{font-family:Sora,sans-serif;letter-spacing:-.045em;color:var(--ink)}
+.dims-home h2{font-size:clamp(30px,3.1vw,49px);line-height:1.16;font-weight:600}
+.dims-home h3{font-size:clamp(21px,1.8vw,29px);line-height:1.25;font-weight:600}
+.dims-home p:not(.home-kicker){font-size:clamp(16px,1.25vw,19px);line-height:1.65;color:var(--muted)}
+.dims-home .home-kicker{
+ display:flex;align-items:center;gap:10px;color:var(--green);font-family:Sora,sans-serif;
+ font-size:11px;line-height:1.4;font-weight:600;letter-spacing:.13em;text-transform:uppercase;margin-bottom:14px;
+}
+.dims-home .home-kicker span{width:25px;height:2px;background:#3c9971;border-radius:3px}
+.dims-home a{text-decoration:none}
+.dims-home .home-link,.dims-home .home-outline,.dims-home .home-solid{
+ display:inline-flex;align-items:center;justify-content:center;gap:10px;
+ font-family:Sora,sans-serif;font-weight:600;font-size:13px;line-height:1.3;
+ transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.dims-home .home-link{color:var(--green);padding:8px 0;white-space:nowrap}
+.dims-home .home-link:hover{color:#003c29}
+.dims-home .home-outline,.dims-home .home-solid{padding:13px 20px;border:1px solid #93b5a5;border-radius:999px;min-height:46px;color:var(--deep)}
+.dims-home .home-outline:hover{background:#e1efe6;border-color:var(--green)}
+.dims-home .home-solid{background:var(--green);color:white;border-color:var(--green)}
+.dims-home .home-solid:hover{background:var(--deep)}
+.dims-home .home-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:30px}
+.dims-home .welcome-layout{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(32px,6vw,96px)}
+.dims-home .welcome-copy{max-width:535px}
+.dims-home .welcome-copy>p:not(.home-kicker),.dims-home .career-copy>p:not(.home-kicker){margin:20px 0 14px}
+.dims-home .welcome-photo{position:relative;height:clamp(275px,30vw,425px);overflow:hidden;border-radius:24px 24px 70px 24px;background:#dce8df}
+.dims-home .welcome-photo:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#15392e75);pointer-events:none}
+.dims-home .welcome-photo img,.dims-home .campus-tile img{width:100%;height:100%;object-fit:cover;display:block}
+.dims-home .welcome-photo img{object-position:center 43%}
+.dims-home .photo-caption{position:absolute;z-index:1;bottom:20px;left:20px;display:flex;align-items:center;gap:10px;color:white;background:#143e32c9;backdrop-filter:blur(8px);padding:10px 15px;border:1px solid #ffffff48;border-radius:14px;font-weight:700;line-height:1.25}
+.dims-home .photo-caption i{font-size:19px}
+.dims-home .photo-caption small{display:block;font-size:12px;font-weight:500;color:#d7e9dd;margin-top:3px}
+.dims-home .home-notices{padding:0 0 clamp(55px,6vw,88px)}
+.dims-home .notice-panel{display:flex;align-items:center;gap:22px;border:1px solid #c8dfd0;border-left:5px solid var(--green);border-radius:18px;background:linear-gradient(115deg,#eef8ef,#f9fbf6);padding:clamp(20px,2.8vw,38px);box-shadow:0 8px 24px #143d2310}
+.dims-home .notice-icon,.dims-home .program-icon{display:grid;place-items:center;flex:none;color:var(--green);background:#dceee0}
+.dims-home .notice-icon{width:62px;height:62px;border-radius:18px;font-size:26px}
+.dims-home .notice-copy{flex:1}
+.dims-home .notice-copy .home-kicker{margin-bottom:5px;font-size:10px}
+.dims-home .notice-copy h2{font-size:clamp(24px,2.2vw,35px)}
+.dims-home .notice-copy p:not(.home-kicker){font-size:15px;margin-top:5px}
+.dims-home .home-programs{background:var(--pale);border-block:1px solid #e3ebe1}
+.dims-home .program-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.dims-home .program-card{background:white;border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3vw,42px);box-shadow:0 8px 22px #163b2410;display:flex;flex-direction:column}
+.dims-home .program-top,.dims-home .program-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dims-home .program-top{margin-bottom:24px}
+.dims-home .program-icon{width:54px;height:54px;border-radius:15px;font-size:23px}
+.dims-home .program-pill{color:var(--green);background:#eaf4eb;border:1px solid #d6e9d9;border-radius:100px;padding:6px 13px;font:600 12px Sora,sans-serif;letter-spacing:.05em}
+.dims-home .program-card p{margin:12px 0 24px;flex:1}
+.dims-home .program-bottom{border-top:1px solid var(--line);padding-top:18px;font-size:14px}
+.dims-home .program-bottom span,.dims-home .program-bottom a{display:inline-flex;align-items:center;gap:8px}
+.dims-home .program-bottom span{color:var(--muted)}
+.dims-home .program-bottom a{color:var(--green);font-weight:800}
+.dims-home .home-campus{background:#fff}
+.dims-home .campus-mosaic{display:grid;grid-template-columns:1.45fr 1fr;grid-template-rows:repeat(2,clamp(140px,15vw,235px));gap:16px}
+.dims-home .campus-tile{position:relative;overflow:hidden;display:block;border-radius:20px;background:#d9e6dd}
+.dims-home .campus-large{grid-row:span 2}
+.dims-home .campus-tile img{transition:transform .45s ease}
+.dims-home .campus-tile:hover img{transform:scale(1.035)}
+.dims-home .campus-tile:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#092e24bd);pointer-events:none}
+.dims-home .campus-tile span{position:absolute;z-index:1;bottom:18px;left:20px;right:20px;display:flex;align-items:center;justify-content:space-between;gap:8px;color:white;font:600 clamp(16px,1.45vw,23px) Sora,sans-serif;letter-spacing:-.04em}
+.dims-home .campus-tile span i{font-size:14px;width:32px;height:32px;display:grid;place-items:center;border:1px solid #ffffff9c;border-radius:50%;flex:none}
+.dims-home .home-careers{background:#eaf3ec}
+.dims-home .career-layout{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:clamp(30px,5vw,75px)}
+.dims-home .recruiter-panel{background:white;border:1px solid #d6e6da;border-radius:24px;padding:clamp(22px,2.7vw,38px);box-shadow:0 12px 32px #204e3010}
+.dims-home .recruiter-panel .home-kicker{margin-bottom:8px}
+.dims-home .hospital-logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0 10px}
+.dims-home .hospital-logos div{min-width:0;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;height:90px;padding:10px;background:white}
+.dims-home .hospital-logos img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+.dims-home .recruiter-panel .logo-note{font-size:12px;color:#667a70}
+.dims-home .home-admissions{background:#fff;padding-bottom:clamp(64px,7vw,108px)}
+.dims-home .admission-banner{display:flex;align-items:center;justify-content:space-between;gap:24px;background:#edf5ec;border:1px solid #d9e8d9;border-radius:24px;padding:clamp(24px,4vw,60px)}
+.dims-home .admission-banner h2{font-size:clamp(27px,2.5vw,40px)}
+.dims-home .admission-banner p:not(.home-kicker){margin-top:10px}
+.dims-home .admission-actions{display:flex;gap:10px;flex-wrap:wrap;flex:none}
+.dims-home [id]{scroll-margin-top:calc(var(--chrome-h,105px) + 15px)}
+.dims-home a:focus-visible{outline:3px solid #2c8e66;outline-offset:4px}
+
+@media(max-width:900px){
+ .dims-home .home-wrap{width:calc(100% - 48px)}
+ .dims-home .welcome-layout,.dims-home .career-layout{gap:28px}
+ .dims-home .admission-banner{align-items:start;flex-direction:column}
+}
+@media(max-width:700px){
+ .dims-home .home-wrap{width:calc(100% - 36px)}
+ .dims-home .home-band{padding:48px 0}
+ .dims-home h2{font-size:clamp(28px,7.5vw,38px)}
+ .dims-home .welcome-layout,.dims-home .career-layout,.dims-home .program-grid{grid-template-columns:1fr;gap:20px}
+ .dims-home .welcome-copy>p:not(.home-kicker),.dims-home .career-copy>p:not(.home-kicker){margin:13px 0 8px}
+ .dims-home .welcome-photo{height:235px;border-radius:18px 18px 44px 18px}
+ .dims-home .home-notices{padding-bottom:45px}
+ .dims-home .notice-panel{display:grid;grid-template-columns:42px 1fr;gap:12px;padding:18px;border-left-width:4px;border-radius:15px}
+ .dims-home .notice-icon{width:42px;height:42px;border-radius:12px;font-size:19px}
+ .dims-home .notice-copy h2{font-size:24px}
+ .dims-home .notice-copy p:not(.home-kicker){font-size:14px}
+ .dims-home .notice-panel .home-outline{grid-column:2;justify-self:start;min-height:40px;padding:9px 15px;font-size:12px}
+ .dims-home .home-heading{align-items:start;flex-direction:column;gap:4px;margin-bottom:18px}
+ .dims-home .program-card{padding:22px;border-radius:17px}
+ .dims-home .program-top{margin-bottom:15px}
+ .dims-home .program-card p{margin:9px 0 15px}
+ .dims-home .program-bottom{font-size:13px}
+ .dims-home .campus-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:200px 125px;gap:9px}
+ .dims-home .campus-large{grid-row:auto;grid-column:span 2}
+ .dims-home .campus-tile{border-radius:14px}
+ .dims-home .campus-tile span{bottom:10px;left:10px;right:10px;font-size:14px}
+ .dims-home .campus-tile span i{width:23px;height:23px;font-size:10px}
+ .dims-home .hospital-logos div{height:68px;padding:6px}
+ .dims-home .home-admissions{padding-bottom:60px}
+ .dims-home .admission-banner{padding:22px;border-radius:18px}
+ .dims-home .admission-actions{width:100%;flex-direction:column}
+}
+/* The original blue mobile hero fills the viewport beneath the fixed header. */
+@media(max-width:1023px){
+ .local-original-hero{height:100svh;min-height:520px}
+ .local-original-hero #hero-slides{height:calc(100% - var(--chrome-h,105px))}
+ .local-original-hero #hero-slides > div:first-child{height:100%;min-height:0;max-height:none}
+ .local-original-hero #hero-slides > div:first-child > div.relative{height:100%}
+ .local-original-hero #hero-slides > div:first-child > div.relative > div:last-child{padding-bottom:8.5rem}
+ .local-original-hero #hero-slides > div:has(button[aria-label="Next slide"]){bottom:5.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+ .dims-home *{transition:none!important;scroll-behavior:auto!important}
+}
+.dims-home .hospital-logos{grid-auto-rows:90px}
+.dims-home .hospital-logos div{height:90px;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.dims-home .hospital-logos img{width:100%;height:64px;max-height:64px;object-fit:contain}
+@media(max-width:700px){
+ .dims-home .hospital-logos{grid-auto-rows:68px}
+ .dims-home .hospital-logos div{height:68px}
+ .dims-home .hospital-logos img{height:52px;max-height:52px}
+}
+@media(max-width:1023px){
+ .local-original-hero #hero-slides{height:100%}
+}
+a[aria-label="Chat on WhatsApp"]{display:none!important}

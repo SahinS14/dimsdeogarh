@@ -1,0 +1,25 @@
+.venv/
+.local-applications/
+node_modules/
+__pycache__/
+*.log
+*.png
+rendered/
+# Temporary capture inputs and working scripts
+/archives.cjs
+/capture.cjs
+/event-*.cjs
+/interactions.cjs
+/more-capture.cjs
+/mirror.py
+/localize.py
+/prepare.py
+/all-articles.json
+/article-paths.json
+/event-paths.json
+/faq-groups.json
+/hero2.html
+/menus-observed.json
+/pages.json
+/testimonial-cards.json
+/testimonials.json

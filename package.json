@@ -1,0 +1,12 @@
+{
+  "name": "dims-deogarh-local",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "python3 server.py",
+    "test": "node tests/smoke.cjs"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}

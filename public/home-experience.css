@@ -1,0 +1,98 @@
+/* Motion below the homepage hero */
+.admissions-steps-section ol > li {
+  position: relative;
+  cursor: pointer;
+  transition: background-color .35s ease, color .35s ease, border-color .35s ease,
+    box-shadow .35s ease, transform .35s cubic-bezier(.16,1,.3,1);
+}
+.admissions-steps-section ol > li a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+}
+.admissions-steps-section ol > li a { position: static; }
+.admissions-steps-section ol > li:hover,
+.admissions-steps-section ol > li:focus-within {
+  background: #155b9b;
+  color: white;
+  border-color: #155b9b;
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px #155b9b40;
+}
+.admissions-steps-section ol > li:hover h3,
+.admissions-steps-section ol > li:hover p,
+.admissions-steps-section ol > li:hover a,
+.admissions-steps-section ol > li:focus-within h3,
+.admissions-steps-section ol > li:focus-within p,
+.admissions-steps-section ol > li:focus-within a { color: #fff; }
+.admissions-steps-section ol > li:hover span,
+.admissions-steps-section ol > li:focus-within span { color: #e1f1ff; }
+.admissions-steps-section ol > li:hover span.relative,
+.admissions-steps-section ol > li:focus-within span.relative { background: #367bb8; }
+.why-feature, .dims-news-card, .recruiter-group figure {
+  transition: transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s ease, border-color .35s ease;
+}
+.why-actions a, .dims-news-card a, .why-feature .why-link {
+  transition: transform .25s ease, color .25s ease;
+}
+@media (hover: hover) {
+  .why-feature:hover, .dims-news-card:hover, .recruiter-group figure:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 26px #173f3420;
+    border-color: #a9cdb9;
+  }
+  .why-actions a:hover, .dims-news-card a:hover, .why-feature .why-link:hover {
+    transform: translateY(-2px);
+  }
+}
+.motion-word {
+  display: inline-block;
+  opacity: .25;
+  transform: translateY(.28em);
+  transition: opacity .65s ease, transform .75s cubic-bezier(.2,.7,.2,1);
+  transition-delay: calc(var(--word-index) * 45ms);
+}
+.motion-heading.is-visible .motion-word {
+  opacity: 1;
+  transform: translateY(0);
+}
+.motion-card {
+  transition: transform .65s cubic-bezier(.2,.7,.2,1), opacity .65s ease,
+    box-shadow .3s ease;
+}
+.motion-card.is-waiting {
+  opacity: .4;
+  transform: translateY(18px);
+}
+app-home .dims-news-card img,
+app-home .about-college-section img,
+app-home .dims-partner-grid img {
+  transition: transform .55s cubic-bezier(.2,.7,.2,1);
+}
+@media (hover: hover) {
+  app-home .dims-news-card:hover img,
+  app-home .about-college-section img:hover {
+    transform: scale(1.025);
+  }
+  app-home .dims-partner-grid figure:hover img {
+    transform: scale(1.04);
+  }
+  app-home .dims-news-card:hover,
+  app-home .dims-partner-grid figure:hover {
+    box-shadow: 0 12px 30px #173f3420;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .admissions-steps-section ol > li { transition: none; }
+  .why-feature, .dims-news-card, .recruiter-group figure,
+  .why-actions a, .dims-news-card a, .why-feature .why-link {
+    transition: none;
+    transform: none;
+  }
+  .motion-word, .motion-card, .motion-card.is-waiting {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
