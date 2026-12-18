@@ -1,5 +1,6 @@
 .venv/
 .local-applications/
+.vercel/
 node_modules/
 __pycache__/
 *.log
@@ -23,3 +24,4 @@ rendered/
 /pages.json
 /testimonial-cards.json
 /testimonials.json
+.vercel
